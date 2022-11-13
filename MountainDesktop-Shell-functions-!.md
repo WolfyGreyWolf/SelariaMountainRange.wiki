@@ -4,7 +4,7 @@ Toggle the start menu state !
 ***
 ```
 Shell.CreateWindow({
-    "URL" : "..." ,
+    "Name" : "..." ,
     "Title" : "..." ,
     "Icon" : "..."
 });
