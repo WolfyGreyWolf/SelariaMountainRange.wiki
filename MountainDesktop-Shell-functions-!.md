@@ -1,0 +1,40 @@
+`Shell.ToggleStartMenu();`
+
+Toggle the start menu state !
+***
+```
+Shell.CreateWindow({
+    "URL" : "..." ,
+    "Title" : "..." ,
+    "Icon" : "..."
+});
+```
+
+Create a window on the shell !
+***
+```
+Shell.SetContextMenuContent([{
+        "Text" : "Example element !",
+        "Event" : "parent.SetShell('SelariaDesktop');"
+    },
+    {
+        "Text" : "Other element !",
+        "Event" : "parent.document.location.href='/';"
+}]);
+```
+
+Change the context menu content
+***
+> This function is brocken ! I have to fix it !
+```
+Shell.InstallSoftware({
+    'ID' : Identifiant ,
+    'Title' : Software title ,
+    'URL' : Software URL ( path ) ,
+    'Icon' : Software icon ,
+    'Start' : {
+        'Title' : Start menu entry title ,
+        'Author' : Software author
+    }
+})
+```
