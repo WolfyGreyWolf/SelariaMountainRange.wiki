@@ -36,5 +36,17 @@ Shell.InstallSoftware({
         'Title' : Start menu entry title ,
         'Author' : Software author
     }
-})
+});
 ```
+
+Install a software on the computer !
+***
+```
+Shell.ShowNotification({
+    "Title" : "..." ,
+    "Text" : "..." ,
+    "Event" : "..."
+});
+```
+
+Show a notification on the desktop !
