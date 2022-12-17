@@ -55,10 +55,10 @@ Show a notification on the desktop !
 
 Reload the shell !
 ***
-### Softwares controls !
 
 `Software[ID_of_the_window]`
 Control the software ( Window content ) !
+***
 
 `Software[ID_of_the_window].Window`
 Control the Window element !
