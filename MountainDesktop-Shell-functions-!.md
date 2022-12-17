@@ -56,9 +56,9 @@ Show a notification on the desktop !
 Reload the shell !
 ***
 
-`Software[ID_of_the_window]`
+`Software[ID_of_the_window].Controller`
 Control the software ( Window content ) !
 ***
 
-`Software[ID_of_the_window].Window`
+`Software[ID_of_the_window]`
 Control the Window element !
