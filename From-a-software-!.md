@@ -10,3 +10,6 @@ Object used for control the shell !
 
 Object used for control the kernel !
 ***
+`ContextWindow.SecondaryWindow(WindowObject);`
+
+Make the Window linked to WindowObject as a "Tool window" of the ContextWindow !
