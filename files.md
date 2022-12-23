@@ -8,6 +8,12 @@ Example :
 "Scripts" : ["/System/Example.js"]
 }
 ```
+***
+
+`/System/Config.json`
+
+Json file used to configure the system !
+
 # Files prefix
 `#`
 Used for hidden a file !
