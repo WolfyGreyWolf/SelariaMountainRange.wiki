@@ -2,7 +2,7 @@
 
 Toggle the start menu state !
 ***
-```
+```js
 Shell.CreateWindow({
     "Name" : "..." ,
     "Title" : "..." ,
@@ -12,7 +12,7 @@ Shell.CreateWindow({
 
 Create a window on the shell !
 ***
-```
+```js
 Shell.SetContextMenuContent([{
         "Text" : "Example element !",
         "Event" : "parent.SetShell('SelariaDesktop');"
@@ -26,7 +26,7 @@ Shell.SetContextMenuContent([{
 Change the context menu content
 ***
 > This function is brocken ! I have to fix it !
-```
+```js
 Shell.InstallSoftware({
     'ID' : Identifiant ,
     'Title' : Software title ,
@@ -41,7 +41,7 @@ Shell.InstallSoftware({
 
 Install a software on the computer !
 ***
-```
+```js
 Shell.ShowNotification({
     "Title" : "..." ,
     "Text" : "..." ,
@@ -62,3 +62,9 @@ Control the software ( Window content ) !
 
 `Software[ID_of_the_window]`
 Control the Window element !
+***
+
+```js
+ChangeWorkspace(WorkspaceNumber);
+```
+Change the active workspace !
