@@ -1,17 +1,10 @@
 # Special files !
-`/System/OnBoot.json`
+`/boot/`
 
-Json file used for run scripts and other thing on boot !
-
-Example :
-```json
-{
-   "Scripts" : ["/System/Example.js"]
-}
-```
+Folder used for run scripts and other thing on boot !
 ***
 
-`/System/Config.json`
+`/etyc/jsv.conf`
 
 Json file used to configure the system !
 
