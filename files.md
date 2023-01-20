@@ -29,15 +29,3 @@ Example :
 ```
 #Test.json
 ```
-
-# Example file structure !
-
-```
-/
-| System/
-| | Command/
-| | | ExampleCommand.cmd
-| | Plugins/
-| | | ExamplePlugin.js
-| | OnBoot.js
-```
